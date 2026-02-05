@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Greeting Card -->
+  <p class="instruction">👉 Touch the card to reveal the greeting 👈</p>
+  <div class="card" id="card">
+    <div class="card-inner">
+      <div class="front">
+        <h2>💌 Greeting Card 💌</h2>
+        <h3>💌 From Your Madam Ji... 💌</h3>
+      </div>
+      <div class="back" id="cardBack">
+        <h1>Happy Valentine’s Day, Bhondu 🌸</h1>
+        <p>
+          School feels like a battlefield sometimes,<br>
+          and seeing you climb all the way to the 2nd floor just to see me<br>
+          feels like the bravest mission ever 😅<br>
+          every step, every quick look around—still you come.<br><br>
+
+          Even when teachers scold us<br>
+          because they already know about us,<br>
+          it somehow feels okay,<br>
+          because those small moments with you<br>
+          make the whole struggle worth it.<br><br>
+
+          Between classes, rules, and daily chaos,<br>
+          you’re the part of my day that feels calm and special,<br>
+          without even trying.<br><br>
+
+          From someone who truly cares,<br>
+          <strong>Your Madam Ji 🧡</strong>
+        </p>
+        <img src="assets/1.png" alt="Valentine Photo 1" class="valentine-photo">
+        <img src="assets/2.png" alt="Valentine Photo 2" class="valentine-photo">
+      </div>
+    </div>
+  </div>
+
+  <!-- Timeline Slider -->
+  <div id="timelineSection">
+    <h2 style="margin-top:50px;">💖 Slide Through Our 6 Months 💖(Slide it to your right.)</h2>
+    <div class="slider-container">
+      <input type="range" min="1" max="6" value="1" class="slider" id="monthSlider">
+      <div class="labels">
+        <span>1st</span><span>2nd</span><span>3rd</span><span>4th</span><span>5th</span><span>6th</span>
+      </div>
+    </div>
+    <div id="typingText" class="typing"></div>
+    <div id="testButton" style="display:none; margin-top:20px;">
+      <button class="valentine-btn" id="valentineBtn">Give Valentine Test</button>
+    </div>
+  </div>
+
+  <!-- Second Typing + Video -->
+  <div id="returnMessage" class="typing"></div>
+  <div id="videoSection">
+    <video id="funVideo" width="600" controls>
+      <source src="assets/a sai asset - Made with Clipchamp.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <!-- Final Typing After Video -->
+  <div id="finalMessage" class="typing"></div>
+
+  <script src="script.js"></script>
+  <!-- Pop Notification Disclaimer -->
+<div id="popNotification">
+  <p>
+    Disclaimer:<br>
+    This website is created for educational and creative purposes only.<br>
+    All content is harmless, respectful, and intended for fun.<br>
+    No content is meant to offend, mislead, or violate any rules.<br><br>
+    <strong>Website made by Atul Kumar Singh™ ©</strong>
+  </p>
+</div>
+</body>
+</html>
